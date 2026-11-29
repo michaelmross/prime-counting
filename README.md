@@ -53,6 +53,6 @@ The rolling script takes inclusive root bounds and prints one row per complete c
 The transfer script accepts three consecutive prime roots or `--range START STOP` to compare each adjoining pair of cells in range. It matches prefixes of equal length and prints both unmatched tails, so it handles shrinking as well as growing intervals. On a matched prefix, `new_prefix = old_prefix - lost + gained`; each full count adds its own tail. For `881 883 887`, the first prefix has 262 primes: 66 offsets are kept, 196 are lost, 195 are gained, and the destination gets 263 more primes in its tail, for a total of 524. This is an exact diagnostic, not a certificate derived from the previous prime count alone. It keeps mark counts for each matched offset and takes more space on wide intervals.
 
 
-## Citation and license
+## License
 
 Code: MIT. Note and data: CC-BY 4.0.
