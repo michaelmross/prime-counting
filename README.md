@@ -23,7 +23,7 @@ This snapshot accompanies [*An Algorithmic Account of Prime Populations Between 
 Run from this directory with Python 3.10 or later:
 
 ```text
-python interval_exact.py 881 883 --quiet
+python interval_exact.py 881 883
 python interval_exact_overlap.py 881 883 --quiet
 python overlap_bound.py 881 883 --core 7
 ```
